@@ -1,6 +1,7 @@
 from multi_swe_bench.harness.repos.cpp.AMReXCodes import *
 from multi_swe_bench.harness.repos.cpp.azerothcore import *
 from multi_swe_bench.harness.repos.cpp.bitcoin import *
+from multi_swe_bench.harness.repos.cpp.cameron314 import *
 from multi_swe_bench.harness.repos.cpp.catchorg import *
 from multi_swe_bench.harness.repos.cpp.celeritas_project import *
 from multi_swe_bench.harness.repos.cpp.cgal import *
